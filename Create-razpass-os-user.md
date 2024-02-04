@@ -42,3 +42,29 @@ echo "Please wait..."
 ./p
 EOF
 ```
+# First login to the razpass host with the p user
+Very good. Now we can login for the first time from another host with ssh and we will see that tha p password program will start immediatly after loggin in. We have to set the p master database password because this is the first time we start p and the password database we be created now.
+```
+melvin@deeplap:~$ ssh p@razpass
+p@razpass's password: 
+Linux razpass 6.1.0-rpi8-rpi-v8 #1 SMP PREEMPT Debian 1:6.1.73-1+rpt1 (2024-01-25) aarch64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Sun Feb  4 14:32:22 2024 from 2001:9e8:d701:9e00:244:3874:a102:8eec
+Please wait...
+
+[p] by Jens Heine <binbash@gmx.net> version: 2024.02.03
+
+Database filename         : /home/p/p/p.db
+
+> Information: Database file does not exist and will be created now.
+> Create a new password to encrypt the database file. Do not forget this password!
+> If you do not want to encrypt the database, leave the password empty.
+
+Enter database password   : 
+```
