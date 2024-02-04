@@ -1,1 +1,1 @@
-razpass - the secure password hardware for the cautious user
+razpass - the secure password hardware for the cautious user by Jens Heine <binbash@gmx.net>
