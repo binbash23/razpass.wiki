@@ -1,7 +1,14 @@
 # Download the image and install it on the sdcard
 
-* set hostname to razpass
-* enable ssh server
+Set hostname to razpass
+```
+hostname razpass
+```
+
+Enable ssh server
+```
+systemctl enable ssh
+```
 
 # Prepare WIFI network
 
