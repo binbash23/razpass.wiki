@@ -36,10 +36,11 @@ Append some commands to the file .bash_profile in the home folder of the p user
 
 ```
 cat >> ~/.bash_profile << EOF
-# run p on login:
+# when bash starts as a login shell: run p on login and exit the bash when p exists:
 cd p
 echo "Please wait..."
 ./p
+exit
 EOF
 ```
 # First login to the razpass host with the p user
