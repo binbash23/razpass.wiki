@@ -5,4 +5,5 @@
 
 # Prepare WIFI network
 
+* create /etc/NetworkManager/system-connections/razpass.nmconnection 
 * nmcli connection modify razpass connection.autoconnect true
