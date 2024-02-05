@@ -32,7 +32,17 @@ And make the program executable
 chmod +x p
 ```
 
-Append some commands to the file .bash_profile in the home folder of the p user
+# Prepare ssh connections
+Create some folders/files as the p user on razpass host
+```
+cd ~
+mkdir .ssh
+chmod 700 .ssh/
+```
+
+# Make p start automatically when logging in
+
+Append these commands to the file .bash_profile in the home folder of the p user
 
 ```
 cat >> ~/.bash_profile << EOF
