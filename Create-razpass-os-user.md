@@ -32,10 +32,10 @@ And make the program executable
 chmod +x p
 ```
 
-Append some commands to the file .bashrc in the home folder of the p user
+Append some commands to the file .bash_profile in the home folder of the p user
 
 ```
-cat >> ~/.bashrc << EOF
+cat >> ~/.bash_profile << EOF
 # run p on login:
 cd p
 echo "Please wait..."
