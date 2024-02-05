@@ -4,3 +4,5 @@
 * enable ssh server
 
 # Prepare WIFI network
+
+* nmcli connection modify razpass connection.autoconnect true
