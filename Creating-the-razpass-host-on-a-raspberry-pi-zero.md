@@ -5,5 +5,8 @@
 
 # Prepare WIFI network
 
-* create /etc/NetworkManager/system-connections/razpass.nmconnection 
-* nmcli connection modify razpass connection.autoconnect true
+Create /etc/NetworkManager/system-connections/Hotspot.nmconnection 
+```
+nmcli device wifi hotspot ifname wlan0 ssid razpass password PASSWORD
+nmcli connection modify Hotspot connection.autoconnect true
+```
