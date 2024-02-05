@@ -10,7 +10,7 @@ Enable ssh server
 systemctl enable ssh
 ```
 
-# Prepare WIFI network
+# Prepare WIFI Hotspot network
 
 Create /etc/NetworkManager/system-connections/Hotspot.nmconnection 
 ```
