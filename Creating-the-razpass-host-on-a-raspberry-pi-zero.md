@@ -5,6 +5,11 @@ Set hostname to razpass
 hostname razpass
 ```
 
+Clear /etc/motd
+```
+echo > /etc/motd
+```
+
 Enable ssh server
 ```
 systemctl enable ssh
