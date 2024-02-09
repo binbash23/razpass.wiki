@@ -1,1 +1,0 @@
-* modify motd in /etc
