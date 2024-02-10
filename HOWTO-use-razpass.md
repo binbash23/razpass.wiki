@@ -1,0 +1,52 @@
+# Loginto razpass
+Per default the razpass creates an ad-hoc wifi network. The network SSID is "razpass" and the password is "razpassrazpass". You can connect from any device to this wifi and then connect with ssh to the p user on the razpass.
+```
+ssh p@razpass
+```
+The password program p will start immediatly and you can use it
+```
+ssh p@usb-eth
+p@usb-eth's password: 
+Linux razpass 6.1.0-rpi8-rpi-v8 #1 SMP PREEMPT Debian 1:6.1.73-1+rpt1 (2024-01-25) aarch64
+Last login: Sat Feb 10 22:07:19 2024 from 192.168.1.42
+Please wait...
+
+[p] by Jens Heine <binbash@gmx.net> version: 2024.02.10
+
+Database filename         : /home/p/p/p.db
+Logical database name     : razpass
+Enter database password   : 
+```
+# Enable razpass to connect to your personal wifi network(s)
+If you use the razpass at home or close to some wifi networks you know, it makes sense not to create the ad-hoc wifi network for the razpass. The reason is: when razpass create his own wifi, there is no internet connection. You can not synchronize/merge your passwords or update the p program or update the razpass os.
+
+## Show wifi connections with "!showconnections"
+```
+[razpass] pshell> !showconnections
+NAME                         UUID                                  TYPE      DEVICE 
+Hotspot                      56fc6630-6bdc-4c7d-a7a4-b6673dd3c610  wifi      wlan0   
+lo                           59383099-0b4a-40f1-a6e3-d40662d11769  loopback  lo     
+[razpass] pshell> 
+```
+As you can see, razpass knows no wifi network and has opened the ad-hoc wifi network "Hotspot".
+## Use "!addconnection" to make razpass know your personal wifi networks
+If you are at home, you can make razpass connect to your home wifi. This enables you to use razpass with an internet connection. Just type 
+```
+!addconnection <YOUR_SSID>
+```
+and enter the wifi password from your wifi network.
+```
+[razpass] pshell> !addconnection YOUR_SSID
+Creating new wifi connection for SSID: YOUR_SSID
+Verbindung »YOUR_SSID« (385a6ede-4c39-46cf-b839-61e4c040c37b) erfolgreich hinzugefügt.
+Passwörter oder Schlüssel sind erforderlich, um auf das Funknetzwerk »YOUR_SSID« zuzugreifen.
+Passwort (802-11-wireless-security.psk): •••••••••••••••
+Verbindung wurde erfolgreich aktiviert (aktiver D-Bus-Pfad: /org/freedesktop/NetworkManager/ActiveConnection/97)
+NAME                         UUID                                  TYPE      DEVICE 
+YOUR_SSID                    385a6ede-4c39-46cf-b839-61e4c040c37b  wifi      wlan0  
+lo                           59383099-0b4a-40f1-a6e3-d40662d11769  loopback  lo     
+Hotspot                      56fc6630-6bdc-4c7d-a7a4-b6673dd3c610  wifi      --     
+[razpass] pshell> 
+```
+Razpass immediately connects to your wifi and you can access razpass no longer over the ad-hoc network but over your wifi network.
+When razpass does not find any known wifi netwiork, it will always fall back to crewate an ad-hoc wifi network.
