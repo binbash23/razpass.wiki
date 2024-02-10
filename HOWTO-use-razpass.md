@@ -50,3 +50,14 @@ Hotspot                      56fc6630-6bdc-4c7d-a7a4-b6673dd3c610  wifi      --
 ```
 Razpass immediately connects to your wifi and you can access razpass no longer over the ad-hoc network but over your wifi network.
 When razpass does not find any known wifi netwiork, it will always fall back to crewate an ad-hoc wifi network.
+# Stop or Reboot
+You can just pull the usb power cable to switch off the razpass. It might be more gracefull to shut it down or reboot it with these commands
+
+Shutdown razpass:
+```
+!halt
+```
+Restart razpass:
+```
+!reboot
+```
