@@ -10,7 +10,7 @@ ssh p@10.42.0.1
 
 The password program p will start immediatly and you can use it
 ```
-ssh p@usb-eth
+ssh p@razpass
 p@usb-eth's password: 
 Linux razpass 6.1.0-rpi8-rpi-v8 #1 SMP PREEMPT Debian 1:6.1.73-1+rpt1 (2024-01-25) aarch64
 Last login: Sat Feb 10 22:07:19 2024 from 192.168.1.42
