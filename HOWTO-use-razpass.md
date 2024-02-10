@@ -53,8 +53,13 @@ lo                           59383099-0b4a-40f1-a6e3-d40662d11769  loopback  lo
 Hotspot                      56fc6630-6bdc-4c7d-a7a4-b6673dd3c610  wifi      --     
 [razpass] pshell> 
 ```
-Razpass immediately connects to your wifi and you can access razpass no longer over the ad-hoc network but over your wifi network.
-When razpass does not find any known wifi netwiork, it will always fall back to crewate an ad-hoc wifi network.
+After you have rebooted the razpass:
+```
+!reboot
+```
+The new wifi is active and razpass will connect to it, if it is available.
+
+When razpass does not find any known wifi network, it will always fall back to crewate an ad-hoc wifi network.
 # Stop or Reboot
 You can just pull the usb power cable to switch off the razpass. It might be more gracefull to shut it down or reboot it with these commands
 
