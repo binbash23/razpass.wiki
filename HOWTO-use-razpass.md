@@ -3,6 +3,11 @@ Per default the razpass creates an ad-hoc wifi network. The network SSID is "raz
 ```
 ssh p@razpass
 ```
+If this does not work, try to connect to this ip
+```
+ssh p@10.42.0.1
+```
+
 The password program p will start immediatly and you can use it
 ```
 ssh p@usb-eth
