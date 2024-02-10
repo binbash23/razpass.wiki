@@ -1,4 +1,4 @@
-# Loginto razpass
+# Razpass Login
 Per default the razpass creates an ad-hoc wifi network. The network SSID is "razpass" and the password is "razpassrazpass". You can connect from any device to this wifi and then connect with ssh to the p user on the razpass.
 ```
 ssh p@razpass
@@ -43,14 +43,9 @@ and enter the wifi password from your wifi network.
 ```
 [razpass] pshell> !addconnection YOUR_SSID
 Creating new wifi connection for SSID: YOUR_SSID
-Verbindung »YOUR_SSID« (385a6ede-4c39-46cf-b839-61e4c040c37b) erfolgreich hinzugefügt.
-Passwörter oder Schlüssel sind erforderlich, um auf das Funknetzwerk »YOUR_SSID« zuzugreifen.
-Passwort (802-11-wireless-security.psk): •••••••••••••••
-Verbindung wurde erfolgreich aktiviert (aktiver D-Bus-Pfad: /org/freedesktop/NetworkManager/ActiveConnection/97)
-NAME                         UUID                                  TYPE      DEVICE 
-YOUR_SSID                    385a6ede-4c39-46cf-b839-61e4c040c37b  wifi      wlan0  
-lo                           59383099-0b4a-40f1-a6e3-d40662d11769  loopback  lo     
-Hotspot                      56fc6630-6bdc-4c7d-a7a4-b6673dd3c610  wifi      --     
+Enter wifi password for YOUR_SSID: YOUR_WIFI_PASSWORD
+Verbindung »YOUR_SSID« (2ab27cc1-e77e-4b75-8d0d-4b4957aeaaa1) erfolgreich hinzugefügt.
+Please restart razpass and the new connection will be used if available.
 [razpass] pshell> 
 ```
 After you have rebooted the razpass:
@@ -59,7 +54,15 @@ After you have rebooted the razpass:
 ```
 The new wifi is active and razpass will connect to it, if it is available.
 
-When razpass does not find any known wifi network, it will always fall back to crewate an ad-hoc wifi network.
+When razpass does not find any known wifi network, it will always fall back to create an ad-hoc wifi network.
+
+## Delete a wifi connection
+If you want to delete a wifi connection you can do it like this:
+```
+[razpass] pshell> !deleteconnection YOUR_SSID
+Verbindung »YOUR_SSID« (639ab856-17b9-4b7a-8750-4c33a97a8b29) erfolgreich gelöscht.
+```
+
 # Stop or Reboot
 You can just pull the usb power cable to switch off the razpass. It might be more gracefull to shut it down or reboot it with these commands
 
@@ -71,3 +74,4 @@ Restart razpass:
 ```
 !reboot
 ```
+
