@@ -4,20 +4,20 @@ First install the default 64bit Raspberry Pi OS on a SD card.
 # Razpass Installation
 Login to the raspberry with the pi user. Download the Razpass repository to the Download folder
 ```
-Cd Downloads
+cd Downloads
 git clone https://github.com/binbash23/razpass.git
 ```
 Change into the source folder and execute the first script with sudo
 ```
 cd razpass/source 
-sudo razpass_prepare_host.sh
+sudo ./razpass_prepare_host.sh
 ```
 And follow the instructions.
 Then run the second script as the p user
 ```
 su p ./razpass_prepare_p_user.sh
 ```
-
+That's it. Now you can connect with any device to the Hotspot called "razpass" with the default password razpassrazpass and then open connect with ssh to p@10.42.0.1 (this is the default ip of the razpass in the Hotspot wifi net).
 # Razpass Login
 Per default the razpass creates an ad-hoc wifi network. The network SSID is "razpass" and the password is "razpassrazpass". You can connect from any device to this wifi and then connect with ssh to the p user on the razpass.
 ```
