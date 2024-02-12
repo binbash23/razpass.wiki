@@ -45,15 +45,10 @@ and enter the wifi password from your wifi network.
 Creating new wifi connection for SSID: YOUR_SSID
 Enter wifi password for YOUR_SSID: YOUR_WIFI_PASSWORD
 Verbindung »YOUR_SSID« (2ab27cc1-e77e-4b75-8d0d-4b4957aeaaa1) erfolgreich hinzugefügt.
-Please restart razpass and the new connection will be used if available.
-[razpass] pshell> 
+The new connection will be activated...
 ```
-After you have rebooted the razpass:
-```
-!reboot
-```
-The new wifi is active and razpass will connect to it, if it is available.
-
+The new wifi connection will be active and razpass will connect to it in the future, if it is available.
+This also means that your current connection (to the Hotspot) will be disconnected. Connect to your previously configured wifi (YOUR_SSID) and connect with ssh to razpass again.
 When razpass does not find any known wifi network, it will always fall back to create an ad-hoc wifi network.
 
 ## Delete a wifi connection
