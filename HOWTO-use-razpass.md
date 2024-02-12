@@ -5,7 +5,17 @@ First install the default 64bit Raspberry Pi OS on a SD card.
 Login to the raspberry with the pi user. Download the Razpass repository to the Download folder
 ```
 Cd Downloads
-git clone 
+git clone https://github.com/binbash23/razpass.git
+```
+Change into the source folder and execute the first script
+```
+cd razpass/source 
+sudo razpass_prepare_host.sh
+```
+And follow the instructions.
+Then run the second script as the p user
+```
+su p ./razpass_prepare_p_user.sh
 ```
 
 # Razpass Login
