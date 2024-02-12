@@ -56,7 +56,7 @@ lo                           59383099-0b4a-40f1-a6e3-d40662d11769  loopback  lo
 As you can see, razpass knows no wifi network and has opened the ad-hoc wifi network "Hotspot".
 ## Use !scanwifi to print all wifi networks that are around
 ```
-!scanwifi
+[razpass] pshell> !scanwifi
 IN-USE  BSSID              SSID                      MODE   CHAN  RATE        SIGNAL  BARS  SECURITY  
 *       xx:38:xx:D6:xx:xx  xxxxxxxxxx                Infra  6     405 Mbit/s  100     ▂▄▆█  WPA2      
         xx:BF:xx:70:xx:xx  UPCxxxxxxx                Infra  11    270 Mbit/s  70      ▂▄▆_  WPA2  
@@ -65,7 +65,7 @@ This command shows all wifi networks thar the razpass can see in the moment. The
 ## Use "!addconnection" to make razpass know your personal wifi networks
 If you are at home, you can make razpass connect to your home wifi. This enables you to use razpass with an internet connection. Just type 
 ```
-!addconnection <YOUR_SSID>
+[razpass] pshell> !addconnection <YOUR_SSID>
 ```
 and enter the wifi password from your wifi network.
 ```
@@ -91,10 +91,10 @@ You can just pull the usb power cable to switch off the razpass. It might be mor
 
 Shutdown razpass:
 ```
-!halt
+[razpass] pshell> !halt
 ```
 Restart razpass:
 ```
-!reboot
+[razpass] pshell> !reboot
 ```
 
