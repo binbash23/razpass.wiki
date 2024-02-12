@@ -7,7 +7,7 @@ Login to the raspberry with the pi user. Download the Razpass repository to the 
 Cd Downloads
 git clone https://github.com/binbash23/razpass.git
 ```
-Change into the source folder and execute the first script
+Change into the source folder and execute the first script with sudo
 ```
 cd razpass/source 
 sudo razpass_prepare_host.sh
