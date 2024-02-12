@@ -1,3 +1,13 @@
+# Raspberry Installation
+First install the default 64bit Raspberry Pi OS on a SD card.
+
+# Razpass Installation
+Login to the raspberry with the pi user. Download the Razpass repository to the Download folder
+```
+Cd Downloads
+git clone 
+```
+
 # Razpass Login
 Per default the razpass creates an ad-hoc wifi network. The network SSID is "razpass" and the password is "razpassrazpass". You can connect from any device to this wifi and then connect with ssh to the p user on the razpass.
 ```
