@@ -1,5 +1,5 @@
 # Useful commands
-When you are logged into the razpass device, you can execute some useful commands from the p prompt
+When you are logged into the razpass device (in the pshell), you can execute some useful commands to control the razpass linux system.
 # !addconnection
 With !addconnection you can announce a wifi network to the razpass. Razpass will then log into this network prior to starting the razpass Hotspot wifi network.
 ```
