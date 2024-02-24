@@ -16,6 +16,13 @@ With !halt you stop the razpass device. It will shutdown.
 ```
 [razpass] pshell> !halt
 ```
+
+# !passwd
+With !passwd command you can change the password of the "p" user of your razpass device.
+```
+[razpass] pshell> !passwd
+```
+
 # !reboot
 With !reboot you restart the razpass device. It will shutdown and start up again.
 ```
@@ -34,3 +41,8 @@ With !showconnections you show all configured network devices of the razpass.
 [razpass] pshell> !showconnections
 ```
 
+# !sudo passwd
+With this command you can change the password of the "root" user of your razpass device.
+```
+[razpass] pshell> !sudo passwd
+```
