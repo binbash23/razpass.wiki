@@ -7,9 +7,9 @@ With !addconnection you can announce a wifi network to the razpass. Razpass will
 ```
 Example:
 ```
-[razpass] pshell> !addconnection "Fritz Box 7299"
+[razpass] pshell> !addconnection 'Fritz Box 7299'
 ```
-Note that you have to use double quotes if you wifi SSID contains spaces.
+Note that you have to use single ticks if you wifi SSID contains spaces.
 # !deleteconnection
 With !deleteconnection you can remove a wifi connection from the razpasss device
 ```
@@ -17,7 +17,7 @@ With !deleteconnection you can remove a wifi connection from the razpasss device
 ```
 Example:
 ```
-[razpass] pshell> !deleteconnection "Fritz Box 7299"
+[razpass] pshell> !deleteconnection 'Fritz Box 7299'
 ```
 # !halt
 With !halt you stop the razpass device. It will shutdown.
