@@ -1,5 +1,26 @@
 # Useful commands
-When you are logged into the razpass device (in the pshell), you can execute some useful commands to control the razpass linux system.
+When you are logged into the razpass device, you can execute some useful commands to control the razpass linux system.
+
+So, at first you log into the razpass with a terminal program (ssh) from your computer or mobile:
+```
+joe@sourcehost:~$ ssh p@razpass
+p@razpass's password: 
+Linux razpass 6.1.0-rpi7-rpi-v8 #1 SMP PREEMPT Debian 1:6.1.63-1+rpt1 (2023-11-24) aarch64
+
+Last login: Mon Feb 26 12:03:59 2024 from 192.168.1.42
+Please wait...
+
+[p] by Jens Heine <binbash@gmx.net> version: 2024.02.25
+
+Database filename         : /home/p/p/p.db
+Logical database name     : razpass
+Enter database password   : ***********
+Access granted.
+[razpass] pshell> 
+
+```
+From this point on you can execute the following commands.
+
 # !addconnection
 With !addconnection you can announce a wifi network to the razpass. Razpass will then log into this network prior to starting the razpass Hotspot wifi network.
 ```
