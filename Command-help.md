@@ -9,7 +9,7 @@ Example:
 ```
 [razpass] pshell> !addconnection 'Fritz Box 7299'
 ```
-Note that you have to use single ticks if you wifi SSID contains spaces.
+Note that you have to use single ticks or double ticks if your wifi SSID contains spaces.
 # !deleteconnection
 With !deleteconnection you can remove a wifi connection from the razpasss device
 ```
@@ -19,6 +19,7 @@ Example:
 ```
 [razpass] pshell> !deleteconnection 'Fritz Box 7299'
 ```
+Note that you have to use single ticks or double ticks if your wifi SSID contains spaces.
 # !halt
 With !halt you stop the razpass device. It will shutdown.
 ```
