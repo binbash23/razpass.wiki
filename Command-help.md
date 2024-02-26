@@ -26,6 +26,12 @@ With !halt you stop the razpass device. It will shutdown.
 [razpass] pshell> !halt
 ```
 
+# !razpass_update
+With this command you can update the raszpass scripts from github to the latest version.
+```
+[razpass] pshell> !razpass_update
+```
+
 # !passwd
 With !passwd command you can change the password of the "p" user of your razpass device.
 ```
