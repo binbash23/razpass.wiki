@@ -32,7 +32,7 @@ Example:
 ```
 Note that you have to use single ticks or double ticks if your wifi SSID contains spaces.
 # !deleteconnection
-With !deleteconnection you can remove a wifi connection from the razpasss device
+With !deleteconnection you can remove a wifi connection from the razpasss device.
 ```
 [razpass] pshell> !deleteconnection <SSID>
 ```
@@ -48,7 +48,7 @@ With !halt you stop the razpass device. It will shutdown.
 ```
 
 # !razpass_update
-With this command you can update the raszpass scripts from github to the latest version.
+With this command you can update the razpass scripts from github to the latest version.
 ```
 [razpass] pshell> !razpass_update
 ```
